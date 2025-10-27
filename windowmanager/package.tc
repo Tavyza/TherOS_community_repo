@@ -3,8 +3,6 @@ NAME:windowmanager
 DESC:A simple window manager that has been moved to the TOCR. Note: This downloads 1 file, it is an installer. Run "windowmanager" to install.
 PROGRAM:src/bin/windowmanager.lua
 
-all in all, 20 dependencies (holy shit)
-including all of the dependencies because if it's just the installer then TOCR can't remove it.
 DEPEND:src/lib/doc/docu
 DEPEND:src/lib/driver/keyboarddriver.lua
 DEPEND:src/lib/driver/networkdriver.lua
